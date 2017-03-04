@@ -1,0 +1,2 @@
+# Week 03/3/17
+## As of now I have set up the schedule page, and I set up some javascript code for it. I am trying to see why it is not running. The plan from now is to either try and establish the connection to the server for the email to work, or to finalize the scheduler, both if possible. ![](https://github.com/jordan13/Final-Capstone/blob/master/week%205%20contact.png)![](https://github.com/jordan13/Final-Capstone/blob/master/week%205%20schedule.png)
