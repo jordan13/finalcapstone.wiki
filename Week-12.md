@@ -1,0 +1,3 @@
+## So far I went back to the scheduler and actually got the calendar to show up, just need to work on getting the alert working for the user to have confirmation that their meeting has been scheduled. I also have been working on getting the color to change and I feel that I am very close, but I just cant get it exact. My hopes for this coming week is to finish the color change early on in the week and get the alert to show up. possibly add a print screen function if time permits. 
+## week of 04/25/17![](https://raw.githubusercontent.com/jordan13/finalcapstone/a8253fe1ac3bc60afb2662a5031d9847633d54bb/Final-Capstone/scheduler%20progress.png)
+![](https://raw.githubusercontent.com/jordan13/finalcapstone/a8253fe1ac3bc60afb2662a5031d9847633d54bb/Final-Capstone/closer.png)
