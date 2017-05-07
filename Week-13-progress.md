@@ -1,0 +1,4 @@
+## As of now I have the color in the square being filled, but the only thing I need to do now is have it so that multiple squares with different boxes appear at the same time. The way it is set up now, if you select one color and have 3 boxes open at once, all the boxes will change to that color. I need to try to get it to remain different colors for the desired amount of boxes needed
+![](https://raw.githubusercontent.com/jordan13/finalcapstone/a2e0b490bc26faab98d7bee4b108c966902265aa/Final-Capstone/Week%2013%20color%20changer%20code.png)
+![](https://raw.githubusercontent.com/jordan13/finalcapstone/a2e0b490bc26faab98d7bee4b108c966902265aa/Final-Capstone/week%2013%20color%20fill.png)
+![](https://raw.githubusercontent.com/jordan13/finalcapstone/a2e0b490bc26faab98d7bee4b108c966902265aa/Final-Capstone/week%2013%20second%20color.png)
